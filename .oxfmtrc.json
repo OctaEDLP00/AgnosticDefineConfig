@@ -1,0 +1,28 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"arrowParens": "avoid",
+	"bracketSameLine": true,
+	"bracketSpacing": true,
+	"embeddedLanguageFormatting": "auto",
+	"endOfLine": "lf",
+	"experimentalSortImports": {
+		"customGroups": [],
+		"groups": [],
+		"ignoreCase": true,
+		"internalPattern": [],
+		"newlinesBetween": true,
+		"order": "asc",
+		"partitionByComment": true,
+		"partitionByNewline": false,
+		"sortSideEffects": false
+	},
+	"experimentalSortPackageJson": true,
+	"ignorePatterns": [],
+	"jsxSingleQuote": true,
+	"printWidth": 100,
+	"semi": false,
+	"singleAttributePerLine": true,
+	"singleQuote": true,
+	"trailingComma": "es5",
+	"useTabs": true
+}

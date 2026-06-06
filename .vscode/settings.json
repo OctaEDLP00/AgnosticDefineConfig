@@ -1,0 +1,19 @@
+{
+	"editor.codeActionsOnSave": {
+		"source.addMissingImports.ts": "always",
+		"source.fixAll.oxc": "explicit",
+		"source.fixAll.ts": "explicit",
+		"source.organizeImports": "explicit",
+		"source.removeUnused.ts": "explicit",
+		"source.removeUnusedImports": "explicit",
+		"source.sortImports": "explicit"
+	},
+	"editor.defaultFormatter": "oxc.oxc-vscode",
+	"editor.formatOnSave": true,
+	"editor.formatOnSaveMode": "file",
+	"oxc.enable": true,
+	"oxc.enable.oxfmt": true,
+	"oxc.enable.oxlint": true,
+	"oxc.lint.run": "onSave",
+	"oxc.tsConfigPath": "../tsconfig.json"
+}

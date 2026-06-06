@@ -1,0 +1,10 @@
+{
+	"recommendations": [
+		"oxc.oxc-vscode",
+		"pflannery.vscode-versionlens",
+		"usernamehw.errorlens",
+		"yoavbls.pretty-ts-errors",
+		"editorconfig.editorconfig",
+		"christian-kohler.path-intellisense"
+	]
+}
